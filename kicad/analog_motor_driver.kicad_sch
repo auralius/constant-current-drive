@@ -3458,7 +3458,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00a56e06-de08-470e-b838-07bfd922d58f")
-		(property "Reference" "U3"
+		(property "Reference" "U2"
 			(at 55.626 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3538,7 +3538,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "U3")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -3555,7 +3555,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a0a8576-da24-4503-8888-db6bcb32440e")
-		(property "Reference" "R1"
+		(property "Reference" "R2"
 			(at 44.196 24.892 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3617,7 +3617,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "R1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -3634,7 +3634,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1133d2df-5456-49a4-bba1-f3f3f7af7826")
-		(property "Reference" "#GND04"
+		(property "Reference" "#GND07"
 			(at 78.74 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3694,7 +3694,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "#GND04")
+					(reference "#GND07")
 					(unit 1)
 				)
 			)
@@ -3711,7 +3711,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12c14ce3-6cdc-45ae-a1d1-9b54f0a8dbcd")
-		(property "Reference" "C5"
+		(property "Reference" "C6"
 			(at 113.03 106.426 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3775,7 +3775,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "C5")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -3874,7 +3874,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18f66693-7ce2-44aa-9f35-4c2275efc675")
-		(property "Reference" "#GND08"
+		(property "Reference" "#GND010"
 			(at 128.27 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -3935,7 +3935,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "#GND08")
+					(reference "#GND010")
 					(unit 1)
 				)
 			)
@@ -3952,7 +3952,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1d8d28b2-9199-456f-8514-ca7797538ce6")
-		(property "Reference" "#GND03"
+		(property "Reference" "#GND05"
 			(at 50.8 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4012,7 +4012,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "#GND03")
+					(reference "#GND05")
 					(unit 1)
 				)
 			)
@@ -4029,7 +4029,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22d4fd62-1756-4dec-ace9-3c1df94340cc")
-		(property "Reference" "C4"
+		(property "Reference" "C3"
 			(at 66.294 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4091,7 +4091,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "C4")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -4108,7 +4108,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "27f3ac5d-a381-4edb-be97-8059c6e6e21f")
-		(property "Reference" "U3"
+		(property "Reference" "U2"
 			(at 50.546 97.536 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4190,7 +4190,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "U3")
+					(reference "U2")
 					(unit 3)
 				)
 			)
@@ -4207,7 +4207,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28d8ea92-e7a1-415b-8b98-2bbef1f53df4")
-		(property "Reference" "R4"
+		(property "Reference" "R6"
 			(at 58.166 59.436 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4269,7 +4269,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "R4")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -4286,7 +4286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ab671a4-7ed2-4a9e-94c1-aa0b2c75b51a")
-		(property "Reference" "C7"
+		(property "Reference" "C11"
 			(at 130.556 100.838 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4306,7 +4306,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Radial_D6.3mm_H5.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_Tantal_D4.5mm_P2.50mm"
 			(at 127 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4348,7 +4348,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "C7")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -4559,7 +4559,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ee08245-0041-4968-9d48-7d6fd206d42b")
-		(property "Reference" "C3"
+		(property "Reference" "C9"
 			(at 125.476 25.908 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4621,7 +4621,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "C3")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -4638,7 +4638,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "45039511-afd6-47a4-91ec-b51f2927afbc")
-		(property "Reference" "R5"
+		(property "Reference" "R7"
 			(at 77.216 67.564 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4700,7 +4700,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "R5")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -4717,7 +4717,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48e0eafd-5683-4d0b-98c1-eccc5cb7266a")
-		(property "Reference" "C9"
+		(property "Reference" "C2"
 			(at 35.306 131.318 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4779,7 +4779,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "C9")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -4796,7 +4796,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4dec5720-e6ea-4d98-b46c-ecc4856fd5b6")
-		(property "Reference" "C10"
+		(property "Reference" "C4"
 			(at 76.454 143.002 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4816,7 +4816,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Radial_D8.0mm_H7.0mm_P3.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_Tantal_D4.5mm_P2.50mm"
 			(at 80.01 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4858,7 +4858,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "C10")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -4875,7 +4875,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f4f7849-be5a-4b05-b331-714c94b6f45b")
-		(property "Reference" "#GND01"
+		(property "Reference" "#GND03"
 			(at 31.75 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4935,7 +4935,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "#GND01")
+					(reference "#GND03")
 					(unit 1)
 				)
 			)
@@ -4952,7 +4952,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5361e486-2d18-4c08-adb7-23105b837f31")
-		(property "Reference" "#GND06"
+		(property "Reference" "#GND04"
 			(at 41.91 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5012,7 +5012,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "#GND06")
+					(reference "#GND04")
 					(unit 1)
 				)
 			)
@@ -5110,7 +5110,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c532825-a1ce-4569-905d-5724c25066b6")
-		(property "Reference" "R11"
+		(property "Reference" "R12"
 			(at 126.746 146.812 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5216,7 +5216,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "R11")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -5233,7 +5233,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "77f83b88-cefc-4875-b83e-5968deb2effe")
-		(property "Reference" "C2"
+		(property "Reference" "C7"
 			(at 115.57 26.416 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5295,7 +5295,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "C2")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -5312,7 +5312,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85f74d7b-3579-45ee-b274-08ebc0a99115")
-		(property "Reference" "R3"
+		(property "Reference" "R5"
 			(at 58.166 46.736 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5374,7 +5374,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "R3")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -5391,7 +5391,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f1aa33d-8331-4b38-8753-adec530d8ecb")
-		(property "Reference" "#GND010"
+		(property "Reference" "#GND02"
 			(at 27.94 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -5451,7 +5451,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "#GND010")
+					(reference "#GND02")
 					(unit 1)
 				)
 			)
@@ -5468,7 +5468,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b94ff6b-8e10-45ab-803a-26a0dc4cd247")
-		(property "Reference" "R10"
+		(property "Reference" "R11"
 			(at 115.57 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5574,7 +5574,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "R10")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -5591,7 +5591,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2dca33a-c0ba-40f5-ad6a-5f11ea593ba2")
-		(property "Reference" "R9"
+		(property "Reference" "R10"
 			(at 95.504 137.922 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5697,7 +5697,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "R9")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -5714,7 +5714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5201409-a2ca-41a5-8735-d377dcd83fe8")
-		(property "Reference" "C6"
+		(property "Reference" "C8"
 			(at 120.65 101.346 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5734,7 +5734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Radial_D6.3mm_H5.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_Tantal_D4.5mm_P2.50mm"
 			(at 119.38 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5776,7 +5776,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "C6")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -5793,7 +5793,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7ed1864-381f-4045-a1f5-f34bf9f339c0")
-		(property "Reference" "C8"
+		(property "Reference" "C1"
 			(at 25.4 131.826 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5855,7 +5855,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "C8")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -5872,7 +5872,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8f301dd-15da-401e-a512-dc7ac1ff1c6f")
-		(property "Reference" "#GND02"
+		(property "Reference" "#GND08"
 			(at 118.11 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5932,7 +5932,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "#GND02")
+					(reference "#GND08")
 					(unit 1)
 				)
 			)
@@ -5949,7 +5949,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad5010e1-f616-46df-bb29-d41aada82271")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 22.352 102.108 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5971,7 +5971,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "footprints:Z03A"
+		(property "Footprint" "OptoDevice:LaserDiode_TO3.3-D3.3-3"
 			(at 22.86 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -6016,7 +6016,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -6033,7 +6033,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b225da0d-efd3-423c-b3d0-a2f6437deeca")
-		(property "Reference" "R6"
+		(property "Reference" "R4"
 			(at 52.578 82.296 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6095,7 +6095,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "R6")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -6194,7 +6194,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9c13271-ac57-4031-b71b-4743ef8fce89")
-		(property "Reference" "R7"
+		(property "Reference" "R1"
 			(at 35.814 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6300,7 +6300,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "R7")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -6440,7 +6440,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd1c0f46-f1aa-47f6-9583-9ffeea2015c0")
-		(property "Reference" "#GND07"
+		(property "Reference" "#GND01"
 			(at 25.4 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6500,7 +6500,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "#GND07")
+					(reference "#GND01")
 					(unit 1)
 				)
 			)
@@ -6517,7 +6517,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e127524f-32ee-4160-9a8f-a256d97724aa")
-		(property "Reference" "C11"
+		(property "Reference" "C10"
 			(at 118.618 155.956 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6579,7 +6579,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "C11")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -6596,7 +6596,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e17108c8-ddbf-4fd2-858d-8c79c91d2d88")
-		(property "Reference" "#GND05"
+		(property "Reference" "#GND09"
 			(at 123.19 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6656,7 +6656,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "#GND05")
+					(reference "#GND09")
 					(unit 1)
 				)
 			)
@@ -6673,7 +6673,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e52d4fed-8f75-47fc-8103-dce0a5fd0536")
-		(property "Reference" "R2"
+		(property "Reference" "R3"
 			(at 44.196 35.306 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6735,7 +6735,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "R2")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -6752,7 +6752,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7d10983-81b7-4233-8675-a482322de763")
-		(property "Reference" "R12"
+		(property "Reference" "R9"
 			(at 88.646 148.844 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6858,7 +6858,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "R12")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -6875,7 +6875,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ebc3c63e-580e-4caa-8dfb-9353ca2e587e")
-		(property "Reference" "C1"
+		(property "Reference" "C5"
 			(at 107.188 30.226 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6939,7 +6939,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "C1")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -6957,7 +6957,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1eb50d3-d6a9-4239-8b99-8410a24a5f1e")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 70.358 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7028,7 +7028,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "U1")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -7045,7 +7045,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7203c37-50c4-4bcd-a345-de4a7fb04d60")
-		(property "Reference" "#GND09"
+		(property "Reference" "#GND06"
 			(at 72.39 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -7106,7 +7106,7 @@
 		(instances
 			(project "analog_motor_driver"
 				(path "/84794e69-47aa-46d8-8dfa-85c12cceafa8"
-					(reference "#GND09")
+					(reference "#GND06")
 					(unit 1)
 				)
 			)
